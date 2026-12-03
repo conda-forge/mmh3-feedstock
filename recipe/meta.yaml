@@ -1,5 +1,5 @@
 {% set name = "mmh3" %}
-{% set version = "5.3.1" %}
+{% set version = "5.3.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/hajimes/{{ name|lower }}/archive/v{{ version }}.tar.gz
-  sha256: 13421810022f5dab96f482ba085582c8e3ebb2be09182754f682473efd1009fd
+  sha256: 2d62ff03e6ea65c330a44ecd945b1bdf580af28a693670df2bfb7d6957aa7ba6
 
 build:
-  number: 1
+  number: 0
   script: {{ PYTHON }} -m pip install . --no-deps --ignore-installed --no-cache-dir -vvv
 
 requirements:
